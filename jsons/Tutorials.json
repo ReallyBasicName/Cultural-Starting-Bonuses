@@ -35,10 +35,13 @@
 			},
 			{
 				"header": 2,
-				"text": "Asian Cultures:"
+				"text": "Asian Cultures:\n"
 			},
 			{
 				"text": "Anatolian:\nMay choose 1 additional Pantheon belief after founding a Religion."
+			},
+			{
+				"text": "Caucasian:\nStarting units have [Drill I]."
 			},
 			{
 				"text": "East Asian:\nStarts with 1 [Worker]."
@@ -75,7 +78,7 @@
 			},
 			{
 				"header": 2,
-				"text": "European Cultures:"
+				"text": "European Cultures:\n"
 			},
 			{
 				"text": "Baltic:\n[Great Prophet] appears in Capital with 1 to 6 neighboring [Forest] tiles upon building a [Shrine]."
@@ -109,7 +112,7 @@
 			},
 			{
 				"header": 2,
-				"text": "North & South American Cultures:"
+				"text": "North & South American Cultures:\n"
 			},
 			{
 				"text": "Amazonian:\nStarts with [Pottery] already researched."
@@ -130,19 +133,19 @@
 				"text": "Latin American:\nStarts with 1 [Population] in Capital."
 			},
 			{
-				"text": "Pacific Northwest:\nStarts with [Sailing] already researched."
-			},
-			{
 				"text": "Mesoamerican:\nStarts with [Calendar] already researched."
 			},
 			{
 				"text": "Oasisamerican:\nFree [Aqueduct] in Capital after discovering [Engineering]."
 			},
 			{
+				"text": "Pacific Northwest:\nStarts with [Sailing] already researched."
+			},
+			{
 				"text": "Patagonian:\nStarts with 1 [Archer]."
 			},
 			{
-				"text": "Plains:\nStarts with [Trapping] already researched."
+				"text": "Plain:\nStarts with [Trapping] already researched."
 			},
 			{
 				"text": "Polar:\nStarts with [Archery] already researched."
@@ -155,7 +158,7 @@
 			},
 			{
 				"header": 2,
-				"text": "Oceanic Cultures:"
+				"text": "Oceanic Cultures:\n"
 			},
 			{
 				"text": "Aboriginal:\nStarts with 1 [Scout], and reveals 1 nearby Natural Wonder."
@@ -171,7 +174,7 @@
 			},
 			{
 				"header": 2,
-				"text": "Other Cultures:"
+				"text": "Other Cultures:\n"
 			},
 			{
 				"text": "Crusader:\nFree [Knight] appears in Capital upon discovering [Chivalry]."
